@@ -1,1 +1,1 @@
-Welcome to the vivedex wiki!
+Welcome to the Vivédex wiki!
